@@ -3,7 +3,7 @@
 Thesis Research Draft
 
 **Date:** 2024-12-20
-**Author:** F. Dion, Ph.D.
+**Author:** Dion Fryson, Ph.D.
 **ORCID:** https://orcid.org/0009-0008-2558-4897
 **DOI:** 10.5281/zenodo.18398646
 **Subject:** Consciousness Studies
@@ -267,7 +267,7 @@ The ultimate goal is the development of what might be called **dynamic mastery**
 
 ***
 
-**ORCID Verification:** F. Dion, Ph.D. [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897)
+**ORCID Verification:** Dion Fryson, Ph.D. [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897)
 
 **Formal Citation:** 
-F. Dion, Ph.D. (2024). *Psychodynamic Interference*. TUOS Press. DOI: [10.5281/zenodo.18398646](https://doi.org/10.5281/zenodo.18398646)
+Dion Fryson, Ph.D. (2024). *Psychodynamic Interference*. TUOS Press. DOI: [10.5281/zenodo.18398646](https://doi.org/10.5281/zenodo.18398646)
